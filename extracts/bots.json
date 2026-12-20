@@ -2,51 +2,51 @@
  "accounts": [
   {
    "login": "dependabot[bot]",
-   "total_events": 156242
+   "total_events": 157142
   },
   {
    "login": "github-actions[bot]",
-   "total_events": 149443
+   "total_events": 149238
   },
   {
    "login": "coderabbitai[bot]",
-   "total_events": 62518
+   "total_events": 63047
   },
   {
    "login": "chatgpt-codex-connector[bot]",
-   "total_events": 33319
-  },
-  {
-   "login": "vercel[bot]",
-   "total_events": 26275
+   "total_events": 33512
   },
   {
    "login": "Copilot",
-   "total_events": 25966
+   "total_events": 26236
+  },
+  {
+   "login": "vercel[bot]",
+   "total_events": 26031
   },
   {
    "login": "renovate[bot]",
-   "total_events": 25327
+   "total_events": 26007
   },
   {
    "login": "devin-ai-integration[bot]",
-   "total_events": 12103
+   "total_events": 11882
   },
   {
    "login": "sonarqubecloud[bot]",
-   "total_events": 9796
+   "total_events": 9785
   },
   {
    "login": "claude[bot]",
-   "total_events": 7432
+   "total_events": 7445
   },
   {
    "login": "loom-fleet-dispatch[bot]",
-   "total_events": 7231
+   "total_events": 7074
   },
   {
    "login": "cloudflare-workers-and-pages[bot]",
-   "total_events": 6773
+   "total_events": 6853
   },
   {
    "login": "cursor[bot]",
@@ -54,61 +54,61 @@
   },
   {
    "login": "dhi-app[bot]",
-   "total_events": 5901
+   "total_events": 6001
   },
   {
    "login": "greptile-apps[bot]",
-   "total_events": 5791
+   "total_events": 5883
   }
  ],
  "by_type": [
   {
-   "bot_events": 272530,
-   "bot_share": 0.2769,
+   "bot_events": 274162,
+   "bot_share": 0.2784,
    "event_type": "PullRequestEvent",
-   "total_events": 984377
+   "total_events": 984878
   },
   {
-   "bot_events": 252825,
-   "bot_share": 0.4966,
+   "bot_events": 252708,
+   "bot_share": 0.494,
    "event_type": "IssueCommentEvent",
-   "total_events": 509069
+   "total_events": 511516
   },
   {
-   "bot_events": 63541,
-   "bot_share": 0.1612,
+   "bot_events": 62616,
+   "bot_share": 0.1601,
    "event_type": "IssuesEvent",
-   "total_events": 394072
+   "total_events": 391221
   },
   {
-   "bot_events": 42511,
-   "bot_share": 0.1714,
+   "bot_events": 42312,
+   "bot_share": 0.1715,
    "event_type": "CreateEvent",
-   "total_events": 248002
+   "total_events": 246691
   },
   {
-   "bot_events": 105036,
-   "bot_share": 0.4546,
+   "bot_events": 104476,
+   "bot_share": 0.4573,
    "event_type": "PullRequestReviewEvent",
-   "total_events": 231064
+   "total_events": 228460
   },
   {
    "bot_events": 0,
    "bot_share": 0.0,
    "event_type": "WatchEvent",
-   "total_events": 160457
+   "total_events": 160252
   },
   {
-   "bot_events": 43392,
-   "bot_share": 0.5497,
+   "bot_events": 45646,
+   "bot_share": 0.553,
    "event_type": "PullRequestReviewCommentEvent",
-   "total_events": 78940
+   "total_events": 82543
   },
   {
-   "bot_events": 26,
+   "bot_events": 27,
    "bot_share": 0.0009,
    "event_type": "ForkEvent",
-   "total_events": 28448
+   "total_events": 28559
   }
  ]
 }

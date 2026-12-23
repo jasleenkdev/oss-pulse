@@ -1,22 +1,22 @@
 [
  {
-  "exact_items": 4217,
-  "exact_median_h": 9.564,
-  "items": 107332,
-  "items_with_response": 20975,
+  "exact_items": 4259,
+  "exact_median_h": 9.74,
+  "items": 107945,
+  "items_with_response": 21178,
   "kind": "issue",
-  "median_h": 17.915,
-  "observed_response_share": 0.1954,
-  "p90_h": 183.5
+  "median_h": 18.038,
+  "observed_response_share": 0.1962,
+  "p90_h": 185.325
  },
  {
   "exact_items": 55,
   "exact_median_h": 5.011,
-  "items": 34938,
-  "items_with_response": 955,
+  "items": 35317,
+  "items_with_response": 962,
   "kind": "pr",
-  "median_h": 10.896,
-  "observed_response_share": 0.0273,
-  "p90_h": 145.594
+  "median_h": 11.013,
+  "observed_response_share": 0.0272,
+  "p90_h": 148.607
  }
 ]

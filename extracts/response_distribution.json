@@ -2,71 +2,71 @@
  {
   "bucket": "under 1h",
   "bucket_order": 1,
-  "exact_responses": 884,
+  "exact_responses": 899,
   "kind": "issue",
-  "responses": 3262
+  "responses": 3250
  },
  {
   "bucket": "1-6h",
   "bucket_order": 2,
-  "exact_responses": 966,
+  "exact_responses": 967,
   "kind": "issue",
-  "responses": 3945
+  "responses": 3928
  },
  {
   "bucket": "6-24h",
   "bucket_order": 3,
-  "exact_responses": 1067,
+  "exact_responses": 1049,
   "kind": "issue",
-  "responses": 4867
+  "responses": 4822
  },
  {
   "bucket": "1-3d",
   "bucket_order": 4,
-  "exact_responses": 713,
+  "exact_responses": 696,
   "kind": "issue",
-  "responses": 4147
+  "responses": 4085
  },
  {
   "bucket": "3d+",
   "bucket_order": 5,
-  "exact_responses": 672,
+  "exact_responses": 657,
   "kind": "issue",
-  "responses": 5059
+  "responses": 4938
  },
  {
   "bucket": "under 1h",
   "bucket_order": 1,
-  "exact_responses": 16,
+  "exact_responses": 18,
   "kind": "pr",
-  "responses": 177
+  "responses": 171
  },
  {
   "bucket": "1-6h",
   "bucket_order": 2,
-  "exact_responses": 15,
+  "exact_responses": 16,
   "kind": "pr",
-  "responses": 217
+  "responses": 211
  },
  {
   "bucket": "6-24h",
   "bucket_order": 3,
-  "exact_responses": 14,
+  "exact_responses": 16,
   "kind": "pr",
-  "responses": 211
+  "responses": 209
  },
  {
   "bucket": "1-3d",
   "bucket_order": 4,
   "exact_responses": 7,
   "kind": "pr",
-  "responses": 155
+  "responses": 160
  },
  {
   "bucket": "3d+",
   "bucket_order": 5,
-  "exact_responses": 6,
+  "exact_responses": 5,
   "kind": "pr",
-  "responses": 187
+  "responses": 186
  }
 ]

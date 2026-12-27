@@ -1,7 +1,7 @@
 [
  {
   "median_rank_shift": 0.0,
-  "repos_scored": 625,
+  "repos_scored": 622,
   "scenario": "baseline",
   "spearman_with_baseline": 1.0,
   "top10_overlap": 10,
@@ -9,48 +9,48 @@
   "top50_overlap": 50
  },
  {
-  "median_rank_shift": 26.0,
-  "repos_scored": 625,
+  "median_rank_shift": 27.0,
+  "repos_scored": 622,
   "scenario": "equal",
-  "spearman_with_baseline": 0.9627,
+  "spearman_with_baseline": 0.9623,
   "top10_overlap": 9,
   "top25_overlap": 20,
-  "top50_overlap": 40
- },
- {
-  "median_rank_shift": 16.0,
-  "repos_scored": 625,
-  "scenario": "gfi_heavy",
-  "spearman_with_baseline": 0.9632,
-  "top10_overlap": 9,
-  "top25_overlap": 20,
-  "top50_overlap": 44
- },
- {
-  "median_rank_shift": 82.0,
-  "repos_scored": 625,
-  "scenario": "health_heavy",
-  "spearman_with_baseline": 0.6987,
-  "top10_overlap": 6,
-  "top25_overlap": 16,
-  "top50_overlap": 28
- },
- {
-  "median_rank_shift": 52.0,
-  "repos_scored": 625,
-  "scenario": "merge_heavy",
-  "spearman_with_baseline": 0.8814,
-  "top10_overlap": 6,
-  "top25_overlap": 19,
   "top50_overlap": 37
  },
  {
-  "median_rank_shift": 57.0,
-  "repos_scored": 625,
-  "scenario": "response_heavy",
-  "spearman_with_baseline": 0.8664,
-  "top10_overlap": 8,
+  "median_rank_shift": 14.5,
+  "repos_scored": 622,
+  "scenario": "gfi_heavy",
+  "spearman_with_baseline": 0.966,
+  "top10_overlap": 9,
+  "top25_overlap": 20,
+  "top50_overlap": 41
+ },
+ {
+  "median_rank_shift": 78.0,
+  "repos_scored": 622,
+  "scenario": "health_heavy",
+  "spearman_with_baseline": 0.7112,
+  "top10_overlap": 7,
+  "top25_overlap": 14,
+  "top50_overlap": 25
+ },
+ {
+  "median_rank_shift": 51.0,
+  "repos_scored": 622,
+  "scenario": "merge_heavy",
+  "spearman_with_baseline": 0.8847,
+  "top10_overlap": 7,
   "top25_overlap": 17,
+  "top50_overlap": 37
+ },
+ {
+  "median_rank_shift": 55.5,
+  "repos_scored": 622,
+  "scenario": "response_heavy",
+  "spearman_with_baseline": 0.8705,
+  "top10_overlap": 7,
+  "top25_overlap": 15,
   "top50_overlap": 28
  }
 ]

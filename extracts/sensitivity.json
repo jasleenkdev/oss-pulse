@@ -1,7 +1,7 @@
 [
  {
   "median_rank_shift": 0.0,
-  "repos_scored": 622,
+  "repos_scored": 614,
   "scenario": "baseline",
   "spearman_with_baseline": 1.0,
   "top10_overlap": 10,
@@ -9,48 +9,48 @@
   "top50_overlap": 50
  },
  {
-  "median_rank_shift": 27.0,
-  "repos_scored": 622,
+  "median_rank_shift": 25.0,
+  "repos_scored": 614,
   "scenario": "equal",
-  "spearman_with_baseline": 0.9623,
+  "spearman_with_baseline": 0.9621,
   "top10_overlap": 9,
-  "top25_overlap": 20,
-  "top50_overlap": 37
+  "top25_overlap": 21,
+  "top50_overlap": 39
  },
  {
-  "median_rank_shift": 14.5,
-  "repos_scored": 622,
+  "median_rank_shift": 14.0,
+  "repos_scored": 614,
   "scenario": "gfi_heavy",
-  "spearman_with_baseline": 0.966,
+  "spearman_with_baseline": 0.968,
   "top10_overlap": 9,
-  "top25_overlap": 20,
-  "top50_overlap": 41
+  "top25_overlap": 21,
+  "top50_overlap": 43
  },
  {
-  "median_rank_shift": 78.0,
-  "repos_scored": 622,
+  "median_rank_shift": 75.0,
+  "repos_scored": 614,
   "scenario": "health_heavy",
-  "spearman_with_baseline": 0.7112,
-  "top10_overlap": 7,
-  "top25_overlap": 14,
-  "top50_overlap": 25
+  "spearman_with_baseline": 0.7198,
+  "top10_overlap": 6,
+  "top25_overlap": 16,
+  "top50_overlap": 27
  },
  {
-  "median_rank_shift": 51.0,
-  "repos_scored": 622,
+  "median_rank_shift": 47.0,
+  "repos_scored": 614,
   "scenario": "merge_heavy",
-  "spearman_with_baseline": 0.8847,
+  "spearman_with_baseline": 0.8816,
   "top10_overlap": 7,
-  "top25_overlap": 17,
-  "top50_overlap": 37
+  "top25_overlap": 18,
+  "top50_overlap": 35
  },
  {
-  "median_rank_shift": 55.5,
-  "repos_scored": 622,
+  "median_rank_shift": 56.0,
+  "repos_scored": 614,
   "scenario": "response_heavy",
-  "spearman_with_baseline": 0.8705,
+  "spearman_with_baseline": 0.8646,
   "top10_overlap": 7,
-  "top25_overlap": 15,
-  "top50_overlap": 28
+  "top25_overlap": 16,
+  "top50_overlap": 31
  }
 ]

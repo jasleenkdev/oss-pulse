@@ -1,197 +1,5 @@
 [
  {
-  "partition_date": "2026-11-29",
-  "partition_hour": 0,
-  "rows_kept": 3999,
-  "rows_read": 4219,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 1,
-  "rows_kept": 4214,
-  "rows_read": 4404,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 2,
-  "rows_kept": 4157,
-  "rows_read": 4355,
-  "rows_rejected": 1,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 3,
-  "rows_kept": 4035,
-  "rows_read": 4218,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 4,
-  "rows_kept": 3932,
-  "rows_read": 4132,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 5,
-  "rows_kept": 4326,
-  "rows_read": 4531,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 6,
-  "rows_kept": 4147,
-  "rows_read": 4379,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 7,
-  "rows_kept": 3919,
-  "rows_read": 4192,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 8,
-  "rows_kept": 3862,
-  "rows_read": 4153,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 9,
-  "rows_kept": 3617,
-  "rows_read": 3830,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 10,
-  "rows_kept": 3607,
-  "rows_read": 3809,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 11,
-  "rows_kept": 3780,
-  "rows_read": 3971,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 12,
-  "rows_kept": 3734,
-  "rows_read": 3924,
-  "rows_rejected": 1,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 13,
-  "rows_kept": 3762,
-  "rows_read": 3986,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 14,
-  "rows_kept": 4042,
-  "rows_read": 4245,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 15,
-  "rows_kept": 3724,
-  "rows_read": 3948,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 16,
-  "rows_kept": 3653,
-  "rows_read": 3856,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 17,
-  "rows_kept": 3581,
-  "rows_read": 3784,
-  "rows_rejected": 1,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 18,
-  "rows_kept": 3654,
-  "rows_read": 3847,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 19,
-  "rows_kept": 3670,
-  "rows_read": 3884,
-  "rows_rejected": 1,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 20,
-  "rows_kept": 3821,
-  "rows_read": 4027,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 21,
-  "rows_kept": 3775,
-  "rows_read": 3973,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 22,
-  "rows_kept": 3643,
-  "rows_read": 3855,
-  "rows_rejected": 1,
-  "status": "ok"
- },
- {
-  "partition_date": "2026-11-29",
-  "partition_hour": 23,
-  "rows_kept": 3634,
-  "rows_read": 3821,
-  "rows_rejected": 0,
-  "status": "ok"
- },
- {
   "partition_date": "2026-11-30",
   "partition_hour": 0,
   "rows_kept": 3883,
@@ -5756,6 +5564,198 @@
   "partition_hour": 23,
   "rows_kept": 3617,
   "rows_read": 3771,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 0,
+  "rows_kept": 3349,
+  "rows_read": 3509,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 1,
+  "rows_kept": 3485,
+  "rows_read": 3650,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 2,
+  "rows_kept": 3428,
+  "rows_read": 3599,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 3,
+  "rows_kept": 3392,
+  "rows_read": 3582,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 4,
+  "rows_kept": 3323,
+  "rows_read": 3471,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 5,
+  "rows_kept": 3490,
+  "rows_read": 3684,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 6,
+  "rows_kept": 3310,
+  "rows_read": 3478,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 7,
+  "rows_kept": 4852,
+  "rows_read": 15888,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 8,
+  "rows_kept": 4327,
+  "rows_read": 9838,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 9,
+  "rows_kept": 4259,
+  "rows_read": 4487,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 10,
+  "rows_kept": 4476,
+  "rows_read": 4719,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 11,
+  "rows_kept": 5628,
+  "rows_read": 12829,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 12,
+  "rows_kept": 5008,
+  "rows_read": 12624,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 13,
+  "rows_kept": 5794,
+  "rows_read": 20248,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 14,
+  "rows_kept": 4649,
+  "rows_read": 12689,
+  "rows_rejected": 1,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 15,
+  "rows_kept": 3523,
+  "rows_read": 3725,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 16,
+  "rows_kept": 3736,
+  "rows_read": 3928,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 17,
+  "rows_kept": 3486,
+  "rows_read": 3683,
+  "rows_rejected": 1,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 18,
+  "rows_kept": 4010,
+  "rows_read": 4218,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 19,
+  "rows_kept": 4131,
+  "rows_read": 4335,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 20,
+  "rows_kept": 4021,
+  "rows_read": 4221,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 21,
+  "rows_kept": 4123,
+  "rows_read": 4344,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 22,
+  "rows_kept": 4749,
+  "rows_read": 4968,
+  "rows_rejected": 0,
+  "status": "ok"
+ },
+ {
+  "partition_date": "2026-12-29",
+  "partition_hour": 23,
+  "rows_kept": 4871,
+  "rows_read": 6014,
   "rows_rejected": 0,
   "status": "ok"
  }
